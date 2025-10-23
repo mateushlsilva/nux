@@ -5,7 +5,6 @@ from typing import Optional
 
 warnings.filterwarnings("ignore")
 
-
 class Llm():
     def __init__(self):
         self.verbose=False 
@@ -13,6 +12,7 @@ class Llm():
 
     def llm(self):
         try:
+            print(settings.MODEL)
             llm = Llama(model_path=settings.MODEL, verbose=self.verbose, n_ctx=settings.N_CTX)
             return llm
         except ValueError as e:

@@ -91,7 +91,6 @@ class Menu():
 
     def menu(self):
         args = self.get_args()
-        
 
         if args.version:
             print("Nux v1.0.0")
